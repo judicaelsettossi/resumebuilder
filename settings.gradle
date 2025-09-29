@@ -1,0 +1,23 @@
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+rootProject.name = "ResumeBuilder"
+include ':app'
+include ':materialedittext'
+include ':kprogresshud'
+include ':about'
+include ':spinkit'
+include ':fab'
+include ':cwac'

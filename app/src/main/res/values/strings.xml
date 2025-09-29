@@ -1,0 +1,61 @@
+<resources>
+    <string name="app_name" translatable="false">Online CV Maker</string>
+
+    <string name="content_description_open_drawer">Open Drawer</string>
+    <string name="content_description_close_drawer">Closed Drawer</string>
+
+    <string name="steps">Steps</string>
+    <string name="rfp_provider_authority" translatable="false">scope.cv.builder</string>
+
+    <string name="navigation_personal_info">Personal Info</string>
+    <string name="navigation_essentials">Essentials</string>
+    <string name="navigation_projects">Projects</string>
+    <string name="navigation_education">Schools</string>
+    <string name="navigation_experience">Experience</string>
+    <string name="navigation_awards">Awards</string>
+    <string name="navigation_preview">Preview</string>
+
+    <string name="action_add">Add</string>
+    <string name="action_save">Save</string>
+    <string name="action_print">Print</string>
+
+    <string name="hint_project_name">Project Name</string>
+    <string name="certification">Certification</string>
+    <string name="hint_detail">Detail</string>
+    <string name="hint_subtitle">Subtitle</string>
+    <string name="hint_description">Description</string>
+    <string name="hint_company_name">Company Name</string>
+    <string name="hint_location">Location</string>
+    <string name="hint_job_title">Job Title</string>
+    <string name="hint_name">Name</string>
+    <string name="hint_address_line1">Address line1</string>
+    <string name="hint_address_line2">Address line2</string>
+    <string name="hint_phone">Phone</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_school_name">School Name</string>
+    <string name="hint_degree">Degree</string>
+    <string name="hint_skills">Skills</string>
+    <string name="hint_languages">Languages</string>
+
+    <string name="generate_resume" translatable="false">Generate Resume</string>
+    <string name="generate_cover" translatable="false">Generate Cover Letter</string>
+    <string name="resume_builder" translatable="false">Resume Builder</string>
+    <string name="cover_builder" translatable="false">Cover Letter Builder</string>
+    <string name="resume_description" translatable="false">Build professional resume to get selected in the interview</string>
+    <string name="cover_description" translatable="false">Build professional cover letter for the better first impression</string>
+    <string name="select_theme" translatable="false">Select A Theme</string>
+    <string name="select_cover" translatable="false">Select Cover Letter</string>
+
+    <string name="message_empty_list">This is empty list</string>
+    <string name="about_us" translatable="false">Nextep Technology one of the best "Software house" providing services to multiple countries. Since 2017, Our software house in Pakistan have been helping global companies and established brands through our unique blend of experience, tools, services, and education</string>
+    <string name="copy_right" translatable="false">Copyrights © %1$d</string>
+
+    <string name="symbol_separator" translatable="false">ㅡ</string>
+    <string name="education">Education</string>
+    <string name="today" translatable="false">Today</string>
+
+    <!--test ads-->
+    <string name="app_id" translatable="false">ca-app-pub-3940256099942544~3347511713</string>
+    <string name="banner_ad_1" translatable="false">ca-app-pub-3940256099942544/6300978111</string>
+
+</resources>

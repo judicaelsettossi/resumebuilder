@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context="scope.cv.builder.EditActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <com.rengwuxian.materialedittext.MaterialEditText
+            android:id="@+id/input_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:hint="@string/hint_school_name"
+            android:inputType="textCapWords"
+            app:met_baseColor="#007688"
+            app:met_errorColor="#ddaa00"
+            app:met_floatingLabel="normal"
+            app:met_floatingLabelTextColor="#8805ad"
+            app:met_helperText="e.g Army Public School"
+            app:met_helperTextColor="#795548"
+            app:met_maxCharacters="20"
+            app:met_primaryColor="#2196F3"
+            app:met_textColor="@color/maincolor"
+            app:met_textColorHint="@android:color/darker_gray"
+            app:met_underlineColor="#003587" />
+
+        <com.rengwuxian.materialedittext.MaterialEditText
+            android:id="@+id/input_detail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:hint="@string/hint_location"
+            android:inputType="textCapWords"
+            app:met_baseColor="#007688"
+            app:met_errorColor="#ddaa00"
+            app:met_floatingLabel="normal"
+            app:met_floatingLabelTextColor="#8805ad"
+            app:met_helperText="e.g Pakistan"
+            app:met_helperTextColor="#795548"
+            app:met_maxCharacters="20"
+            app:met_primaryColor="#2196F3"
+            app:met_textColor="@color/maincolor"
+            app:met_textColorHint="@android:color/darker_gray"
+            app:met_underlineColor="#003587" />
+
+        <com.rengwuxian.materialedittext.MaterialEditText
+            android:id="@+id/input_subtitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:hint="@string/hint_degree"
+            android:inputType="textCapWords"
+            app:met_baseColor="#007688"
+            app:met_errorColor="#ddaa00"
+            app:met_floatingLabel="normal"
+            app:met_floatingLabelTextColor="#8805ad"
+            app:met_helperText="e.g Secondary School Education"
+            app:met_helperTextColor="#795548"
+            app:met_maxCharacters="20"
+            app:met_primaryColor="#2196F3"
+            app:met_textColor="@color/maincolor"
+            app:met_textColorHint="@android:color/darker_gray"
+            app:met_underlineColor="#003587" />
+
+        <com.rengwuxian.materialedittext.MaterialEditText
+            android:id="@+id/input_description"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:hint="@string/hint_description"
+            android:inputType="text|textCapSentences|textMultiLine"
+            app:met_baseColor="#007688"
+            app:met_errorColor="#ddaa00"
+            app:met_floatingLabel="normal"
+            app:met_floatingLabelTextColor="#8805ad"
+            app:met_helperText="e.g Matriculation SSC 2011"
+            app:met_helperTextColor="#795548"
+            app:met_maxCharacters="20"
+            app:met_primaryColor="#2196F3"
+            app:met_textColor="@color/maincolor"
+            app:met_textColorHint="@android:color/darker_gray"
+            app:met_underlineColor="#003587" />
+
+    </LinearLayout>
+</ScrollView>

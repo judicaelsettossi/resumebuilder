@@ -1,0 +1,154 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context="scope.cv.builder.fragments.PersonalInfoFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <de.hdodenhof.circleimageview.CircleImageView xmlns:app="http://schemas.android.com/apk/res-auto"
+            android:id="@+id/profile_image"
+            android:layout_width="96dp"
+            android:layout_height="96dp"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="10dp"
+            android:src="@drawable/avatar"
+            app:civ_border_color="@color/dark_gray"
+            app:civ_border_width="2dp" />
+
+        <com.rengwuxian.materialedittext.MaterialEditText
+            android:id="@+id/input_name"
+            android:layout_marginBottom="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_name"
+            app:met_floatingLabel="normal"
+            app:met_helperText="e.g Salman Shah"
+            app:met_maxCharacters="5"
+            app:met_baseColor="#007688"
+            app:met_primaryColor="#2196F3"
+            app:met_textColor="@color/maincolor"
+            app:met_textColorHint="@android:color/darker_gray"
+            app:met_errorColor="#ddaa00"
+            app:met_helperTextColor="#795548"
+            app:met_underlineColor="#003587"
+            app:met_floatingLabelTextColor="#8805ad"/>
+
+        <com.rengwuxian.materialedittext.MaterialEditText
+            android:id="@+id/input_job_title"
+            android:layout_marginBottom="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_job_title"
+            app:met_floatingLabel="normal"
+            app:met_helperText="e.g Android Developer"
+            app:met_maxCharacters="15"
+            app:met_baseColor="#007688"
+            app:met_primaryColor="#2196F3"
+            app:met_textColor="@color/maincolor"
+            app:met_textColorHint="@android:color/darker_gray"
+            app:met_errorColor="#ddaa00"
+            app:met_helperTextColor="#795548"
+            app:met_underlineColor="#003587"
+            app:met_floatingLabelTextColor="#8805ad"/>
+
+        <com.rengwuxian.materialedittext.MaterialEditText
+            android:id="@+id/input_address1"
+            android:layout_marginBottom="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_address_line1"
+            app:met_floatingLabel="normal"
+            app:met_helperText="e.g House # 123, street xyz"
+            app:met_maxCharacters="20"
+            app:met_baseColor="#007688"
+            app:met_primaryColor="#2196F3"
+            app:met_textColor="@color/maincolor"
+            app:met_textColorHint="@android:color/darker_gray"
+            app:met_errorColor="#ddaa00"
+            app:met_helperTextColor="#795548"
+            app:met_underlineColor="#003587"
+            app:met_floatingLabelTextColor="#8805ad"/>
+
+        <com.rengwuxian.materialedittext.MaterialEditText
+            android:id="@+id/input_address2"
+            android:layout_marginBottom="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_address_line2"
+            app:met_floatingLabel="normal"
+            app:met_helperText="e.g Islamabad, Pakistan"
+            app:met_maxCharacters="15"
+            app:met_baseColor="#007688"
+            app:met_primaryColor="#2196F3"
+            app:met_textColor="@color/maincolor"
+            app:met_textColorHint="@android:color/darker_gray"
+            app:met_errorColor="#ddaa00"
+            app:met_helperTextColor="#795548"
+            app:met_underlineColor="#003587"
+            app:met_floatingLabelTextColor="#8805ad"/>
+
+        <com.rengwuxian.materialedittext.MaterialEditText
+            android:id="@+id/input_phone"
+            android:inputType="phone"
+            android:layout_marginBottom="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_phone"
+            app:met_floatingLabel="normal"
+            app:met_helperText="e.g +923008944222"
+            app:met_maxCharacters="13"
+            app:met_baseColor="#007688"
+            app:met_primaryColor="#2196F3"
+            app:met_textColor="@color/maincolor"
+            app:met_textColorHint="@android:color/darker_gray"
+            app:met_errorColor="#ddaa00"
+            app:met_helperTextColor="#795548"
+            app:met_underlineColor="#003587"
+            app:met_floatingLabelTextColor="#8805ad"/>
+
+        <com.rengwuxian.materialedittext.MaterialEditText
+            android:id="@+id/input_email"
+            android:inputType="textEmailAddress"
+            android:layout_marginBottom="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_email"
+            app:met_floatingLabel="normal"
+            app:met_helperText="e.g syedsalmanshah15@gmail.com"
+            app:met_maxCharacters="20"
+            app:met_baseColor="#007688"
+            app:met_primaryColor="#2196F3"
+            app:met_textColor="@color/maincolor"
+            app:met_textColorHint="@android:color/darker_gray"
+            app:met_errorColor="#ddaa00"
+            app:met_helperTextColor="#795548"
+            app:met_underlineColor="#003587"
+            app:met_floatingLabelTextColor="#8805ad"/>
+
+        <com.rengwuxian.materialedittext.MaterialEditText
+            android:id="@+id/input_objectives"
+            android:inputType="textEmailAddress"
+            android:layout_marginBottom="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Objective"
+            app:met_floatingLabel="normal"
+            app:met_helperText="e.g To secure a challenging position in a reputable organization"
+            app:met_maxCharacters="20"
+            app:met_baseColor="#007688"
+            app:met_primaryColor="#2196F3"
+            app:met_textColor="@color/maincolor"
+            app:met_textColorHint="@android:color/darker_gray"
+            app:met_errorColor="#ddaa00"
+            app:met_helperTextColor="#795548"
+            app:met_underlineColor="#003587"
+            app:met_floatingLabelTextColor="#8805ad"/>
+
+    </LinearLayout>
+</ScrollView>

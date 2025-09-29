@@ -1,0 +1,389 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:fab="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context="scope.cv.builder.CoverLetterTempelateOne">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:id="@+id/coverContainer"
+        android:visibility="gone"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:translationZ="3dp"
+            android:gravity="right"
+            android:layout_gravity="bottom">
+
+            <com.github.clans.fab.FloatingActionMenu
+                android:id="@+id/menu_yellow"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_alignParentBottom="true"
+                android:layout_alignParentRight="true"
+                android:layout_marginRight="10dp"
+                android:layout_marginBottom="10dp"
+                android:layout_marginLeft="10dp"
+                android:layout_marginTop="10dp"
+                fab:menu_labels_style="@style/MenuLabelsStyle"
+                fab:menu_labels_showAnimation="@anim/jump_from_down"
+                fab:menu_labels_hideAnimation="@anim/jump_to_down"
+                fab:menu_animationDelayPerItem="0"
+                fab:menu_shadowColor="#444"
+                fab:menu_colorNormal="#FFB805"
+                fab:menu_colorPressed="#F2AB00"
+                fab:menu_colorRipple="#D99200">
+
+                <com.github.clans.fab.FloatingActionButton
+                    android:id="@+id/btnShare"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/ic_baseline_share_24"
+                    fab:fab_label="Share"
+                    style="@style/MenuButtonsStyle" />
+
+            </com.github.clans.fab.FloatingActionMenu>
+
+        </LinearLayout>
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="15dp">
+
+                <TextView
+                    android:id="@+id/txtCover"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:text="Muhammad Raza Saeed" />
+
+            </LinearLayout>
+
+        </ScrollView>
+
+    </FrameLayout>
+
+    <ScrollView
+        android:id="@+id/dataEntryLayout"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="Company Info"
+                android:textColor="@color/black"
+                android:textSize="16sp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <com.rengwuxian.materialedittext.MaterialEditText
+                    android:id="@+id/input_name"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="10dp"
+                    android:hint="@string/hint_name"
+                    app:met_baseColor="#007688"
+                    app:met_errorColor="#ddaa00"
+                    app:met_floatingLabel="normal"
+                    app:met_floatingLabelTextColor="#8805ad"
+                    app:met_helperText="e.g Raza Saeed"
+                    app:met_helperTextColor="#795548"
+                    app:met_maxCharacters="5"
+                    app:met_primaryColor="#2196F3"
+                    app:met_textColor="@color/maincolor"
+                    app:met_textColorHint="@android:color/darker_gray"
+                    app:met_underlineColor="#003587" />
+
+                <com.rengwuxian.materialedittext.MaterialEditText
+                    android:id="@+id/input_position"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="10dp"
+                    android:hint="@string/hint_job_title"
+                    app:met_baseColor="#007688"
+                    app:met_errorColor="#ddaa00"
+                    app:met_floatingLabel="normal"
+                    app:met_floatingLabelTextColor="#8805ad"
+                    app:met_helperText="e.g Android Developer"
+                    app:met_helperTextColor="#795548"
+                    app:met_maxCharacters="15"
+                    app:met_primaryColor="#2196F3"
+                    app:met_textColor="@color/maincolor"
+                    app:met_textColorHint="@android:color/darker_gray"
+                    app:met_underlineColor="#003587" />
+
+                <com.rengwuxian.materialedittext.MaterialEditText
+                    android:id="@+id/input_address1"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="10dp"
+                    android:hint="@string/hint_address_line1"
+                    app:met_baseColor="#007688"
+                    app:met_errorColor="#ddaa00"
+                    app:met_floatingLabel="normal"
+                    app:met_floatingLabelTextColor="#8805ad"
+                    app:met_helperText="e.g House # 123, street 2"
+                    app:met_helperTextColor="#795548"
+                    app:met_maxCharacters="20"
+                    app:met_primaryColor="#2196F3"
+                    app:met_textColor="@color/maincolor"
+                    app:met_textColorHint="@android:color/darker_gray"
+                    app:met_underlineColor="#003587" />
+
+                <com.rengwuxian.materialedittext.MaterialEditText
+                    android:id="@+id/input_address2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="10dp"
+                    android:hint="@string/hint_address_line2"
+                    app:met_baseColor="#007688"
+                    app:met_errorColor="#ddaa00"
+                    app:met_floatingLabel="normal"
+                    app:met_floatingLabelTextColor="#8805ad"
+                    app:met_helperText="e.g Boulevard Texas"
+                    app:met_helperTextColor="#795548"
+                    app:met_maxCharacters="15"
+                    app:met_primaryColor="#2196F3"
+                    app:met_textColor="@color/maincolor"
+                    app:met_textColorHint="@android:color/darker_gray"
+                    app:met_underlineColor="#003587" />
+
+                <com.rengwuxian.materialedittext.MaterialEditText
+                    android:id="@+id/input_phone"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="10dp"
+                    android:hint="@string/hint_phone"
+                    android:inputType="phone"
+                    app:met_baseColor="#007688"
+                    app:met_errorColor="#ddaa00"
+                    app:met_floatingLabel="normal"
+                    app:met_floatingLabelTextColor="#8805ad"
+                    app:met_helperText="e.g +923165994525"
+                    app:met_helperTextColor="#795548"
+                    app:met_maxCharacters="13"
+                    app:met_primaryColor="#2196F3"
+                    app:met_textColor="@color/maincolor"
+                    app:met_textColorHint="@android:color/darker_gray"
+                    app:met_underlineColor="#003587" />
+
+                <com.rengwuxian.materialedittext.MaterialEditText
+                    android:id="@+id/input_email"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="10dp"
+                    android:hint="@string/hint_email"
+                    android:inputType="textEmailAddress"
+                    app:met_baseColor="#007688"
+                    app:met_errorColor="#ddaa00"
+                    app:met_floatingLabel="normal"
+                    app:met_floatingLabelTextColor="#8805ad"
+                    app:met_helperText="e.g razasaeed135@gmail.com"
+                    app:met_helperTextColor="#795548"
+                    app:met_maxCharacters="20"
+                    app:met_primaryColor="#2196F3"
+                    app:met_textColor="@color/maincolor"
+                    app:met_textColorHint="@android:color/darker_gray"
+                    app:met_underlineColor="#003587" />
+
+                <com.rengwuxian.materialedittext.MaterialEditText
+                    android:id="@+id/input_ad_source"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="10dp"
+                    android:hint="Advertisement Source"
+                    android:inputType="text"
+                    app:met_baseColor="#007688"
+                    app:met_errorColor="#ddaa00"
+                    app:met_floatingLabel="normal"
+                    app:met_floatingLabelTextColor="#8805ad"
+                    app:met_helperText="e.g Dubizzle, Indeed, others"
+                    app:met_helperTextColor="#795548"
+                    app:met_maxCharacters="20"
+                    app:met_primaryColor="#2196F3"
+                    app:met_textColor="@color/maincolor"
+                    app:met_textColorHint="@android:color/darker_gray"
+                    app:met_underlineColor="#003587" />
+
+                <com.rengwuxian.materialedittext.MaterialEditText
+                    android:id="@+id/input_qualification"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:visibility="gone"
+                    android:layout_marginBottom="10dp"
+                    android:hint="Qualification"
+                    android:inputType="text"
+                    app:met_baseColor="#007688"
+                    app:met_errorColor="#ddaa00"
+                    app:met_floatingLabel="normal"
+                    app:met_floatingLabelTextColor="#8805ad"
+                    app:met_helperText="e.g BS(CS)"
+                    app:met_helperTextColor="#795548"
+                    app:met_maxCharacters="20"
+                    app:met_primaryColor="#2196F3"
+                    app:met_textColor="@color/maincolor"
+                    app:met_textColorHint="@android:color/darker_gray"
+                    app:met_underlineColor="#003587" />
+
+                <com.rengwuxian.materialedittext.MaterialEditText
+                    android:id="@+id/input_experience"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:visibility="gone"
+                    android:layout_marginBottom="10dp"
+                    android:hint="Experience"
+                    android:inputType="number"
+                    app:met_baseColor="#007688"
+                    app:met_errorColor="#ddaa00"
+                    app:met_floatingLabel="normal"
+                    app:met_floatingLabelTextColor="#8805ad"
+                    app:met_helperText="e.g 2, 5, 10"
+                    app:met_helperTextColor="#795548"
+                    app:met_maxCharacters="20"
+                    app:met_primaryColor="#2196F3"
+                    app:met_textColor="@color/maincolor"
+                    app:met_textColorHint="@android:color/darker_gray"
+                    app:met_underlineColor="#003587" />
+
+                <com.rengwuxian.materialedittext.MaterialEditText
+                    android:id="@+id/input_date"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="5dp"
+                    android:focusable="false"
+                    android:hint="Date"
+                    android:inputType="text"
+                    app:met_baseColor="#007688"
+                    app:met_errorColor="#ddaa00"
+                    app:met_floatingLabel="normal"
+                    app:met_floatingLabelTextColor="#8805ad"
+                    app:met_helperText="28-8-2019"
+                    app:met_helperTextColor="#795548"
+                    app:met_maxCharacters="20"
+                    app:met_primaryColor="#2196F3"
+                    app:met_textColor="@color/maincolor"
+                    app:met_textColorHint="@android:color/darker_gray"
+                    app:met_underlineColor="#003587" />
+
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="Application Info"
+                android:textColor="@color/black"
+                android:textSize="16sp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <com.rengwuxian.materialedittext.MaterialEditText
+                    android:id="@+id/input_employer_name"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="10dp"
+                    android:hint="Writing to:"
+                    app:met_baseColor="#007688"
+                    app:met_errorColor="#ddaa00"
+                    app:met_floatingLabel="normal"
+                    app:met_floatingLabelTextColor="#8805ad"
+                    app:met_helperText="e.g Mr. John Doe"
+                    app:met_helperTextColor="#795548"
+                    app:met_maxCharacters="5"
+                    app:met_primaryColor="#2196F3"
+                    app:met_textColor="@color/maincolor"
+                    app:met_textColorHint="@android:color/darker_gray"
+                    app:met_underlineColor="#003587" />
+
+                <com.rengwuxian.materialedittext.MaterialEditText
+                    android:id="@+id/input_company_name"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="10dp"
+                    android:hint="Company name:"
+                    app:met_baseColor="#007688"
+                    app:met_errorColor="#ddaa00"
+                    app:met_floatingLabel="normal"
+                    app:met_floatingLabelTextColor="#8805ad"
+                    app:met_helperText="e.g Xyz Technologies"
+                    app:met_helperTextColor="#795548"
+                    app:met_maxCharacters="5"
+                    app:met_primaryColor="#2196F3"
+                    app:met_textColor="@color/maincolor"
+                    app:met_textColorHint="@android:color/darker_gray"
+                    app:met_underlineColor="#003587" />
+
+                <com.rengwuxian.materialedittext.MaterialEditText
+                    android:id="@+id/input_company_address"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="10dp"
+                    android:hint="Company address:"
+                    app:met_baseColor="#007688"
+                    app:met_errorColor="#ddaa00"
+                    app:met_floatingLabel="normal"
+                    app:met_floatingLabelTextColor="#8805ad"
+                    app:met_helperText="e.g 35 Fuller Place, Brooklyn"
+                    app:met_helperTextColor="#795548"
+                    app:met_maxCharacters="5"
+                    app:met_primaryColor="#2196F3"
+                    app:met_textColor="@color/maincolor"
+                    app:met_textColorHint="@android:color/darker_gray"
+                    app:met_underlineColor="#003587" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/btnGenerateMyCover"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:layout_margin="5dp"
+        android:text="@string/generate_resume"
+        android:textColor="@color/white"
+        app:cardBackgroundColor="@color/colorPrimary"
+        app:cardCornerRadius="5dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fontFamily="@font/montserrat_regular_font"
+            android:gravity="center"
+            android:text="@string/generate_cover"
+            android:textColor="@color/white" />
+    </androidx.cardview.widget.CardView>
+
+</LinearLayout>

@@ -1,0 +1,53 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context="scope.cv.builder.fragments.EssentialsFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <com.rengwuxian.materialedittext.MaterialEditText
+            android:id="@+id/input_skills"
+            android:inputType="textCapWords"
+            android:layout_marginBottom="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_skills"
+            app:met_floatingLabel="normal"
+            app:met_helperText="e.g Android, iOS, Web"
+            app:met_maxCharacters="20"
+            app:met_baseColor="#007688"
+            app:met_primaryColor="#2196F3"
+            app:met_textColor="@color/maincolor"
+            app:met_textColorHint="@android:color/darker_gray"
+            app:met_errorColor="#ddaa00"
+            app:met_helperTextColor="#795548"
+            app:met_underlineColor="#003587"
+            app:met_floatingLabelTextColor="#8805ad"/>
+
+        <com.rengwuxian.materialedittext.MaterialEditText
+            android:id="@+id/input_languages"
+            android:inputType="textCapWords"
+            android:layout_marginBottom="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_languages"
+            app:met_floatingLabel="normal"
+            app:met_helperText="e.g Urdu, English, Punjabi"
+            app:met_maxCharacters="20"
+            app:met_baseColor="#007688"
+            app:met_primaryColor="#2196F3"
+            app:met_textColor="@color/maincolor"
+            app:met_textColorHint="@android:color/darker_gray"
+            app:met_errorColor="#ddaa00"
+            app:met_helperTextColor="#795548"
+            app:met_underlineColor="#003587"
+            app:met_floatingLabelTextColor="#8805ad"/>
+
+    </LinearLayout>
+</ScrollView>

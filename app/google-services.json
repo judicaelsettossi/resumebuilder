@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "913265941654",
+    "firebase_url": "https://cvfiver-acfd7.firebaseio.com",
+    "project_id": "cvfiver-acfd7",
+    "storage_bucket": "cvfiver-acfd7.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:913265941654:android:595b77e5d791453186f6b7",
+        "android_client_info": {
+          "package_name": "scope.cv.builder"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "913265941654-fptnp0q0jkqd690cd9jeeodpvntprnqc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCuBoX0Y6iWKok0qJsR4S8oooFruqgdMtA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "913265941654-fptnp0q0jkqd690cd9jeeodpvntprnqc.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
